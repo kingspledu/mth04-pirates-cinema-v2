@@ -1,0 +1,54 @@
+{
+  "book": "MTH #4: Pirates Past Noon",
+  "backgrounds": [
+    {
+      "id": "bg01_frog_creek_rain",
+      "name": "프로그 크릭 빗속 참나무 숲 & 나무집 외관",
+      "role": "Ch.1 · Ch.9~10 (비 오는 숲 → 햇살 젖은 숲)",
+      "image": "assets/backgrounds/bg01_frog_creek_rain.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel architectural & environment reference sheet (2x2 grid on left 84%): Top-Left: Cozy Pennsylvania suburban kids' bedroom window streaked with heavy rain looking out toward dark oak woods; Top-Right: Wind-swept rainy Frog Creek oak woodland path with swaying branches and puddles; Bottom-Left: Tallest ancient oak tree in rain with the rustic wooden Magic Tree House perched high in branches and rope ladder hanging straight down from the underside floor opening; Bottom-Right: Same Frog Creek oak woods sparkling in warm post-rain afternoon sunshine with wet glistening leaves. EMPTY environments, NO people."
+    },
+    {
+      "id": "bg02_caribbean_beach_palm",
+      "name": "카리브해 푸른 해변 & 야자수 나무집",
+      "role": "Ch.2 · Ch.3 · Ch.4 · Ch.8 (열대 해변 · 야자수)",
+      "image": "assets/backgrounds/bg02_caribbean_beach_palm.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel environment reference sheet (2x2 grid on left 84%) of a 1700s Caribbean tropical island beach: Top-Left: Bright blinding turquoise Caribbean sea, gentle white surf lapping onto hot pale golden sand under vivid noon sunlight; Top-Right: Tall curving coconut palm tree at the beach edge with the rustic wooden Magic Tree House nestled high in the palm fronds and rope ladder hanging strictly from its underside floor opening; Bottom-Left: Wide cove panorama showing sandy shoreline, dark sea rocks in the distance, and dense tropical greenery; Bottom-Right: Close coastal view of wet sand, seashells, and sparkling turquoise shallows. EMPTY environments, NO people."
+    },
+    {
+      "id": "bg03_pirate_rowboat_cove",
+      "name": "해적 나룻배 & 검은 해적기 범선 원경",
+      "role": "Ch.3 · Ch.5 · Ch.7 (만 해적선 · 나룻배)",
+      "image": "assets/backgrounds/bg03_pirate_rowboat_cove.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical maritime reference sheet (2x2 grid on left 84%) of 18th-century Caribbean pirate vessels: Top-Left: Weathered wooden pirate galleon anchored offshore in turquoise cove flying a tattered black Jolly Roger skull-and-crossbones flag from its mainmast; Top-Right: Rough-hewn wooden pirate rowboat with heavy wooden oars resting on foaming turquoise surf; Bottom-Left: Gathering dark grey storm clouds rolling over the distant pirate galleon as whitecap waves rise; Bottom-Right: Low waterline view of dark choppy Caribbean waves slapping against weathered tarred oak ship hull timbers. EMPTY of people."
+    },
+    {
+      "id": "bg04_pirate_ship_deck",
+      "name": "18세기 해적 범선 갑판 (폭풍 전야)",
+      "role": "Ch.6 · Ch.7 (갑판 · 돛대 · 폭풍)",
+      "image": "assets/backgrounds/bg04_pirate_ship_deck.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical 18th-century wooden pirate galleon deck reference sheet (2x2 grid on left 84%): Top-Left: Wide deck view of salt-bleached oak planks, towering wooden masts, billowing patched canvas sails, and tangled hemp rigging; Top-Right: Heavy timber ship railing overlooking dark churning whitecap sea under ominous steel-grey gale clouds; Bottom-Left: Steep wooden companionway stairs and heavy brass-bound oak cabin door beneath the quarterdeck; Bottom-Right: Close-up of snapped hemp ropes, weathered wooden wheel, and iron belaying pins drenched by sea spray. EMPTY of people."
+    },
+    {
+      "id": "bg05_captains_cabin",
+      "name": "본즈 선장의 선실 내부",
+      "role": "Ch.6 · Ch.7 (선장실 · 보물지도 · 등불)",
+      "image": "assets/backgrounds/bg05_captains_cabin.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel historical 18th-century pirate Captain's Cabin interior reference sheet (2x2 grid on left 84%): Top-Left: Dim timber-walled stern cabin with heavy oak table, unrolled aged parchment treasure map, brass compass, and swinging warm oil lantern; Top-Right: Mullioned stern cabin windows looking out over dark storm-tossed ocean waves; Bottom-Left: Cluttered corner stacked with iron-bound wooden sea chests, dusty bottles, rolled charts, and coils of rope; Bottom-Right: Heavy bolted oak cabin door with iron latch and flickering amber candlelight shadows. EMPTY of people."
+    },
+    {
+      "id": "bg06_whales_eye_rock",
+      "name": "고래의 눈(Whale's Eye) 검은 바위 & 폭풍 해변",
+      "role": "Ch.6 · Ch.7 · Ch.8 (보물 발굴지 · 폭풍우)",
+      "image": "assets/backgrounds/bg06_whales_eye_rock.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel cinematic island treasure site reference sheet (2x2 grid on left 84%): Top-Left: Massive dark black volcanic rock shaped unmistakably like a breaching whale's head with a round eye-like hollow jutting from the Caribbean sandy beach; Top-Right: Howling tropical gale bending palm trees almost sideways as sheets of torrential rain lash the dark wet sand; Bottom-Left: Deep dug pit in rain-soaked sand beneath the black whale-shaped rock revealing the corner of an ancient iron-bound wooden treasure chest gleaming with gold coins; Bottom-Right: Dramatic storm-lit shoreline with crashing frothy waves and dark thunderclouds overhead. EMPTY of people."
+    },
+    {
+      "id": "bg07_treehouse_interior_m",
+      "name": "마법의 나무집 내부 (바닥 해치 사다리 · 빛나는 M · 메달리온)",
+      "role": "Ch.1 · Ch.2 · Ch.8~10 (공간 설계도 고정)",
+      "image": "assets/backgrounds/bg07_treehouse_interior_m.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. 4-panel Spatial Blueprint interior reference sheet (2x2 grid on left 84%) of the rustic wooden Magic Tree House: Top-Left: Wide interior showing rough plank walls, ONE open square wooden window on the side wall, and ONE square wooden FLOOR OPENING (trapdoor hatch) in the floorboards where the rope ladder connects EXCLUSIVELY (NEVER on the window); Top-Right: Close-up of the wooden floorboards with the carved letter 'M' glowing softly beside a gold 'M' medallion and a blue leather bookmark; Bottom-Left: Rainy cool afternoon light inside the tree house with neatly stacked old hardcover books along the wall; Bottom-Right: Warm golden post-rain sunlight streaming through the open side window across the wooden floor. EMPTY of people."
+    }
+  ]
+}

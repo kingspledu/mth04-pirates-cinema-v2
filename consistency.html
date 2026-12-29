@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MTH #4 Pirates Past Noon — Independent Consistency Bible (15 Sheets)</title>
+<style>
+  :root {
+    --bg: #0f1218; --surface: #171c26; --surface-2: #222938;
+    --text: #f0eee9; --muted: #a6a298; --border: #2f3749;
+    --accent: #e5a93c; --accent-soft: rgba(229, 169, 60, 0.16);
+  }
+  [data-theme="light"] {
+    --bg: #f6f3eb; --surface: #ffffff; --surface-2: #ece7da;
+    --text: #1c1a17; --muted: #655f54; --border: #dcd5c5;
+    --accent: #9e6b21; --accent-soft: rgba(158, 107, 33, 0.12);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .topbar { max-width: 1280px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .brand { font-weight: 800; font-size: 1.02rem; display: flex; align-items: center; gap: 8px; }
+  .pill { background: var(--accent); color: #111; padding: 2px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 800; }
+  main { max-width: 1280px; margin: 0 auto; padding: 26px 20px 72px; }
+  .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 26px 28px; margin-bottom: 24px; }
+  .hero h1 { margin: 0 0 8px; font-size: 1.65rem; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .audit-box { margin-top: 16px; background: var(--surface-2); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 16px; font-size: 0.88rem; }
+  h2 { font-size: 1.25rem; margin: 32px 0 14px; display: flex; align-items: center; gap: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .card.wide { grid-column: 1 / -1; }
+  .card img { width: 100%; display: block; background: #111; cursor: zoom-in; }
+  .card-body { padding: 14px 16px; }
+  .card-title { font-weight: 800; font-size: 1rem; margin-bottom: 4px; }
+  .card-role { font-size: 0.82rem; color: var(--accent); font-weight: 700; margin-bottom: 6px; }
+  .card-note { font-size: 0.84rem; color: var(--muted); }
+  #lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.88); display: none; align-items: center; justify-content: center; z-index: 999; padding: 24px; cursor: zoom-out; }
+  #lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <span>🏴‍☠️ MTH #4 Pirates Past Noon</span>
+      <span class="pill">Independent v2.0 Consistency Bible · 15 Sheets</span>
+    </div>
+    <nav class="nav">
+      <a class="btn primary" href="index.html">📖 읽기 웹사이트 (893장면)</a>
+      <a class="btn" href="https://kingspledu.github.io/night-of-the-ninjas-cinema-v2/" target="_blank">🥷 MTH #5 바로가기 ↗</a>
+      <a class="btn" href="https://github.com/kingspledu/mth04-pirates-cinema-v2" target="_blank">💻 GitHub ↗</a>
+      <button class="btn" id="themeBtn">☀️ 라이트</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <h1 id="pageTitle">MTH #4: Pirates Past Noon — 완전 독립 캐릭터·배경 일관성 바이블</h1>
+    <p id="pageSub"></p>
+    <div class="audit-box">
+      <strong>✅ 원문 전수 복장·공간 감사(Wardrobe &amp; Spatial Audit) 확정 사항:</strong><br/>
+      • <strong>잭(Jack):</strong> 1장(비옷+장화) → 2장 나무집에서 비옷 벗고 해변에서 <strong>장화·양말까지 벗어 2~8장 전 구간 맨발</strong>(하늘색 셔츠+롤업 청바지+갈색 백팩) → 8장 탈출 시 장화만 다시 착용.<br/>
+      • <strong>애니(Annie):</strong> 1장(비옷+장화) → 2장 나무집에서 비옷 벗되 <strong>노란 장화는 2~10장 끝까지 그대로 착용</strong> ("They'll dry out").<br/>
+      • <strong>공간 설계도 불변 규칙:</strong> 나무집 밧줄 사다리는 오직 <strong>바닥 사각 해치(FLOOR OPENING)</strong>에만 연결 (창문 사다리 영구 금지).
+    </div>
+  </section>
+
+  <h2>🎭 신규 등장인물 턴어라운드 (7종)</h2>
+  <section class="grid" id="charGrid"></section>
+
+  <h2>📏 전 등장인물 상대 신장 비교 라인업 (1종)</h2>
+  <section class="grid" id="lineupGrid"></section>
+
+  <h2>🏝️ 핵심 무대 · 배경 4뷰 시트 (7종)</h2>
+  <section class="grid" id="bgGrid"></section>
+</main>
+<div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src="" alt="" /></div>
+<script src="data/consistency_bundle.js?v=100"></script>
+<script>
+const C = window.CONSISTENCY_DATA;
+document.getElementById('pageTitle').textContent = C.title;
+document.getElementById('pageSub').textContent = C.subtitle;
+
+function openLb(src) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lightbox').style.display = 'flex';
+}
+
+document.getElementById('charGrid').innerHTML = C.characters.map(c => `
+  <article class="card">
+    <img src="${c.image}?v=100" alt="${c.name}" onclick="openLb(this.src)" />
+    <div class="card-body">
+      <div class="card-title">${c.name} <span style="opacity:0.65;font-size:0.82rem;">(${c.height_cm}cm)</span></div>
+      <div class="card-role">${c.role}</div>
+      <div class="card-note">${c.wardrobe_note}</div>
+    </div>
+  </article>
+`).join('');
+
+document.getElementById('lineupGrid').innerHTML = C.lineups.map(l => `
+  <article class="card wide">
+    <img src="${l.image}?v=100" alt="${l.name}" onclick="openLb(this.src)" />
+    <div class="card-body"><div class="card-title">${l.name}</div></div>
+  </article>
+`).join('');
+
+document.getElementById('bgGrid').innerHTML = C.backgrounds.map(b => `
+  <article class="card">
+    <img src="${b.image}?v=100" alt="${b.name}" onclick="openLb(this.src)" />
+    <div class="card-body">
+      <div class="card-title">${b.name}</div>
+      <div class="card-role">${b.role}</div>
+    </div>
+  </article>
+`).join('');
+
+document.getElementById('themeBtn').onclick = () => {
+  const cur = document.documentElement.getAttribute('data-theme');
+  document.documentElement.setAttribute('data-theme', cur === 'light' ? '' : 'light');
+  document.getElementById('themeBtn').textContent = cur === 'light' ? '☀️ 라이트' : '🌙 다크';
+};
+</script>
+</body>
+</html>

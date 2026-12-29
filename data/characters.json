@@ -1,0 +1,76 @@
+{
+  "book": "MTH #4: Pirates Past Noon",
+  "characters": [
+    {
+      "id": "c01_jack",
+      "name": "Jack (잭)",
+      "role": "8세 주인공 · 안경 · 비옷/맨발 2단 복장",
+      "height_cm": 128,
+      "wardrobe_note": "Ch.1 우비+장화 → Ch.2~8 맨발+캐주얼 셔츠+롤업 청바지+갈색 가죽 백팩 → Ch.8~10 젖은 장화",
+      "image": "assets/characters/c01_jack.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Character turnaround reference sheet of Jack, an 8-year-old American boy with messy dark-brown hair, curious hazel eyes behind round tortoiseshell glasses, wearing a light-blue cotton collared shirt, rolled-up dark-blue jeans, brown leather backpack (barefoot island look on left 3 panels: front, 3/4 side, profile; AND wearing bright yellow hooded rain slicker over jeans with yellow rain boots on bottom-right inset + close-up face portrait). Pure neutral light-grey studio backdrop."
+    },
+    {
+      "id": "c02_annie",
+      "name": "Annie (애니)",
+      "role": "7세 여동생 · 양갈래 · 장화 유지",
+      "height_cm": 120,
+      "wardrobe_note": "Ch.1 노란 우비+장화 → Ch.2~10 우비 벗고 캐주얼 티셔츠+청바지+노란 장화 끝까지 유지",
+      "image": "assets/characters/c02_annie.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Character turnaround reference sheet of Annie, a 7-year-old American girl with bright blonde hair tied in twin pigtails, cheerful fearless expression, wearing a casual striped teal-and-white t-shirt, dark-blue jeans, and bright yellow rubber rain boots (island look in front, 3/4 view, side profile; plus inset wearing bright yellow rain slicker over her outfit + close-up face portrait). Pure neutral light-grey studio backdrop."
+    },
+    {
+      "id": "c03_polly",
+      "name": "Polly the Parrot (앵무새 폴리)",
+      "role": "수수께끼의 열대 앵무새 (모건의 변신)",
+      "height_cm": 38,
+      "wardrobe_note": "선명한 에메랄드 초록·진홍·황금빛 깃털, 지혜로운 눈빛",
+      "image": "assets/characters/c03_polly.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Multi-angle live-action animal reference sheet of Polly, a vivid tropical parrot with lustrous emerald-green wings, crimson-red crest and chest feathers, golden-yellow tail accents, curved ivory-black beak, and extraordinarily intelligent bright dark eyes: perched front view, side profile, wings spread in mid-flight, and close-up head detail. Pure neutral studio backdrop."
+    },
+    {
+      "id": "c04_capn_bones",
+      "name": "Cap'n Bones (본즈 선장)",
+      "role": "18세기 카리브해 해적 선장 · 검은 안대",
+      "height_cm": 184,
+      "wardrobe_note": "검은 안대, 헝클어진 수염, 검은 이빨 미소, 삼각모, 낡은 해군 코트, 커틀러스·권총",
+      "image": "assets/characters/c04_capn_bones.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Historical 18th-century live-action cinema character turnaround sheet of Cap'n Bones, a tall menacing Caribbean pirate captain in his late 40s, weathered sun-scarred face, black leather eye patch over left eye, tangled dark beard, grim menacing grin, weathered black tricorn hat, tattered dark-navy wool captain's coat over salt-stained linen shirt, wide leather baldric and belt with curved steel cutlass and flintlock pistol, tall worn leather sea boots. Front, 3/4 view, side profile, and intense close-up face portrait. Neutral studio backdrop."
+    },
+    {
+      "id": "c05_pinky",
+      "name": "Pinky (핑키)",
+      "role": "해적 부하 1 · 마르고 신경질적",
+      "height_cm": 170,
+      "wardrobe_note": "빛바랜 붉은 두건, 줄무늬 린넨 셔츠, 기운 바지, 삽/커틀러스",
+      "image": "assets/characters/c05_pinky.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Historical 18th-century live-action cinema character turnaround sheet of Pinky, a wiry scrawny nervous Caribbean pirate deckhand in his 30s with gaunt sunburned face, scraggly stubble, faded crimson headscarf bandana tied around head, salt-stained faded striped linen shirt, patched canvas breeches, rope belt with dagger, worn leather boots. Front, 3/4 view, side profile, and close-up portrait. Neutral studio backdrop."
+    },
+    {
+      "id": "c06_stinky",
+      "name": "Stinky (스팅키)",
+      "role": "해적 부하 2 · 건장하고 거친 갑판원",
+      "height_cm": 176,
+      "wardrobe_note": "낡은 양모 조끼, 찢어진 베이지 셔츠, 덥수룩한 수염, 가죽 벨트·장화",
+      "image": "assets/characters/c06_stinky.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Historical 18th-century live-action cinema character turnaround sheet of Stinky, a burly stocky grimy 18th-century Caribbean pirate deckhand in his 40s with heavy bushy dark beard, knit wool sailor cap, ragged dark-brown wool vest over torn sweat-stained beige linen shirt, wide brass-buckled leather belt, rough patched trousers, heavy mud-caked sea boots. Front, 3/4 view, side profile, and close-up portrait. Neutral studio backdrop."
+    },
+    {
+      "id": "c07_morgan",
+      "name": "Morgan le Fay (모건 르 페이)",
+      "role": "아서왕 시대의 신비로운 마법사·사서",
+      "height_cm": 168,
+      "wardrobe_note": "은백색 긴 머리, 숨겨진 주머니가 있는 짙은 에메랄드·자줏빛 벨벳 망토",
+      "image": "assets/characters/c07_morgan.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Live-action cinema character turnaround sheet of Morgan le Fay, a dignified serene medieval Arthurian enchantress and librarian in her late 30s with long flowing silver-white hair, luminous gentle eyes, wearing an authentic deep-emerald and midnight-violet velvet hooded cloak with subtle gold embroidery and hidden pocket over a dark linen gown. Front, 3/4 view, side profile, and serene close-up portrait. Neutral studio backdrop."
+    }
+  ],
+  "lineups": [
+    {
+      "id": "lineup_mth04_cast",
+      "name": "MTH 04 전 등장인물 상대 신장 비교 라인업 (cm)",
+      "image": "assets/lineups/lineup_mth04_cast.jpg",
+      "prompt": "CRITICAL LAYOUT: Left 84% of the 16:9 canvas holds the clean multi-panel reference sheet; Right 16% of the entire 16:9 canvas is a COMPLETELY EMPTY pure solid white (#FFFFFF) blank margin for watermark isolation (ZERO art, ZERO borders, ZERO text in the right 16%). Ultra-realistic 35mm Kodak live-action cinema production reference sheet, natural film grain, authentic skin and fabric textures, neutral studio lighting, strictly NO anime, NO cartoon, NO illustration, NO CGI look, NO text labels or watermarks in the art area. Full-body side-by-side live-action cast height comparison lineup standing straight on a neutral light-grey studio floor from tallest on left to shortest on right: (1) Cap'n Bones (184cm tall pirate captain with black eye patch, tricorn hat, dark coat), (2) Stinky (176cm stocky bearded pirate in wool vest), (3) Pinky (170cm wiry pirate in red bandana), (4) Morgan le Fay (168cm silver-haired enchantress in emerald-violet velvet cloak), (5) Jack (128cm 8-year-old boy with round glasses, light-blue shirt, jeans, barefoot, brown backpack), (6) Annie (120cm 7-year-old girl with blonde pigtails, striped t-shirt, jeans, yellow rain boots), (7) Polly the vivid green-and-red parrot perched on a low wooden stand beside Annie (38cm). Accurate real-world human scale proportions."
+    }
+  ]
+}
