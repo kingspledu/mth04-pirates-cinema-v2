@@ -83,7 +83,7 @@
   <section class="grid" id="bgGrid"></section>
 </main>
 <div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src="" alt="" /></div>
-<script src="data/consistency_bundle.js?v=200"></script>
+<script src="data/consistency_bundle.js?v=210"></script>
 <script>
 const C = window.CONSISTENCY_DATA;
 document.getElementById('pageTitle').textContent = C.title;
@@ -96,7 +96,7 @@ function openLb(src) {
 
 document.getElementById('charGrid').innerHTML = C.characters.map(c => `
   <article class="card">
-    <img src="${c.image}?v=200" alt="${c.name}" onclick="openLb(this.src)" />
+    <img src="${c.image}?v=210" alt="${c.name}" onclick="openLb(this.src)" />
     <div class="card-body">
       <div class="card-title">${c.name} <span style="opacity:0.65;font-size:0.82rem;">(${c.height_cm}cm)</span></div>
       <div class="card-role">${c.role}</div>
@@ -107,17 +107,17 @@ document.getElementById('charGrid').innerHTML = C.characters.map(c => `
 
 document.getElementById('lineupGrid').innerHTML = C.lineups.map(l => `
   <article class="card wide">
-    <img src="${l.image}?v=200" alt="${l.name}" onclick="openLb(this.src)" />
+    <img src="${l.image}?v=210" alt="${l.name}" onclick="openLb(this.src)" />
     <div class="card-body"><div class="card-title">${l.name}</div></div>
   </article>
 `).join('');
 
 document.getElementById('itemGrid').innerHTML = (C.items || []).map(it => `
-  <article class="card"><img src="${it.image}?v=200" alt="${it.name}" onclick="openLb(this.src)" />
+  <article class="card"><img src="${it.image}?v=210" alt="${it.name}" onclick="openLb(this.src)" />
     <div class="card-body"><div class="card-title">${it.name}</div><div class="card-role">${it.role}</div></div></article>`).join('');
 document.getElementById('bgGrid').innerHTML = C.backgrounds.map(b => `
   <article class="card">
-    <img src="${b.image}?v=200" alt="${b.name}" onclick="openLb(this.src)" />
+    <img src="${b.image}?v=210" alt="${b.name}" onclick="openLb(this.src)" />
     <div class="card-body">
       <div class="card-title">${b.name}</div>
       <div class="card-role">${b.role}</div>
