@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>MTH #4 Pirates Past Noon — Independent Consistency Bible (15 Sheets)</title>
+<title>MTH #4 Pirates Past Noon — Independent Consistency Bible (17 Sheets)</title>
 <style>
   :root {
     --bg: #0f1218; --surface: #171c26; --surface-2: #222938;
@@ -48,7 +48,7 @@
   <div class="topbar">
     <div class="brand">
       <span>🏴‍☠️ MTH #4 Pirates Past Noon</span>
-      <span class="pill">Independent v2.0 Consistency Bible · 15 Sheets</span>
+      <span class="pill">Independent v2.0 Consistency Bible · 17 Sheets</span>
     </div>
     <nav class="nav">
       <a class="btn primary" href="index.html">📖 읽기 웹사이트 (893장면)</a>
@@ -76,11 +76,14 @@
   <h2>📏 전 등장인물 상대 신장 비교 라인업 (1종)</h2>
   <section class="grid" id="lineupGrid"></section>
 
+  <h2>🎒 핵심 아이템 · 소품 일관성 바이블 (2종)</h2>
+  <section class="grid" id="itemGrid"></section>
+
   <h2>🏝️ 핵심 무대 · 배경 4뷰 시트 (7종)</h2>
   <section class="grid" id="bgGrid"></section>
 </main>
 <div id="lightbox" onclick="this.style.display='none'"><img id="lbImg" src="" alt="" /></div>
-<script src="data/consistency_bundle.js?v=100"></script>
+<script src="data/consistency_bundle.js?v=200"></script>
 <script>
 const C = window.CONSISTENCY_DATA;
 document.getElementById('pageTitle').textContent = C.title;
@@ -93,7 +96,7 @@ function openLb(src) {
 
 document.getElementById('charGrid').innerHTML = C.characters.map(c => `
   <article class="card">
-    <img src="${c.image}?v=100" alt="${c.name}" onclick="openLb(this.src)" />
+    <img src="${c.image}?v=200" alt="${c.name}" onclick="openLb(this.src)" />
     <div class="card-body">
       <div class="card-title">${c.name} <span style="opacity:0.65;font-size:0.82rem;">(${c.height_cm}cm)</span></div>
       <div class="card-role">${c.role}</div>
@@ -104,14 +107,17 @@ document.getElementById('charGrid').innerHTML = C.characters.map(c => `
 
 document.getElementById('lineupGrid').innerHTML = C.lineups.map(l => `
   <article class="card wide">
-    <img src="${l.image}?v=100" alt="${l.name}" onclick="openLb(this.src)" />
+    <img src="${l.image}?v=200" alt="${l.name}" onclick="openLb(this.src)" />
     <div class="card-body"><div class="card-title">${l.name}</div></div>
   </article>
 `).join('');
 
+document.getElementById('itemGrid').innerHTML = (C.items || []).map(it => `
+  <article class="card"><img src="${it.image}?v=200" alt="${it.name}" onclick="openLb(this.src)" />
+    <div class="card-body"><div class="card-title">${it.name}</div><div class="card-role">${it.role}</div></div></article>`).join('');
 document.getElementById('bgGrid').innerHTML = C.backgrounds.map(b => `
   <article class="card">
-    <img src="${b.image}?v=100" alt="${b.name}" onclick="openLb(this.src)" />
+    <img src="${b.image}?v=200" alt="${b.name}" onclick="openLb(this.src)" />
     <div class="card-body">
       <div class="card-title">${b.name}</div>
       <div class="card-role">${b.role}</div>
